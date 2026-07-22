@@ -1,0 +1,21 @@
+customer_id,customer_name,country_code,segment
+CUST-001,Aurora Retail,PL,Enterprise
+CUST-002,Baltic Homes,PL,SMB
+CUST-003,Carpathia Ltd,RO,Enterprise
+CUST-004,Danube Traders,HU,SMB
+CUST-005,Elbe Systems,CZ,Enterprise
+CUST-006,Forest Co,SK,SMB
+CUST-007,Gdansk Group,PL,Enterprise
+CUST-008,Herzegovina Goods,HU,SMB
+CUST-009,Istropol,SK,Enterprise
+CUST-010,Jagiellon Trade,PL,SMB
+CUST-011,Krakow Direct,PL,Enterprise
+CUST-012,Linden Retail,CZ,SMB
+CUST-013,Moldova Home,RO,Enterprise
+CUST-014,Nitra Works,SK,SMB
+CUST-015,Olsztyn Partners,PL,Enterprise
+CUST-016,Prague Import,CZ,SMB
+CUST-017,Quassia Foods,RO,Enterprise
+CUST-018,Rzeszow Ltd,PL,SMB
+CUST-019,Szeged Industries,HU,Enterprise
+CUST-020,Tatra Goods,SK,SMB
